@@ -1,7 +1,3 @@
-Scheduled for development for minor releases:
-
-## 0.1.0
-
 ### 1. Vendor Offerings Views
 
 Two application views that allow a user to browse offerings from vendors that could make good surprises for a user's friends. The first view is a browse view: a feed of items that are highly likely to be purchased for gifting. The second view is an overlay panel that shows details for a selected offering, with CTA and added sales pressure. A user can select a friend from a search component within this view to either A. add the offering to a checkout cart for the selected recipient by selecting "Add to cart", or B. a user can select "Send it" which will immediately purchase the item and notify the recipient.
