@@ -1,4 +1,4 @@
-Surprise Me is a full stack, feature-rich social app built with Python, React and Postgres. The flagship service offered through Surprise Me gives users the capability give surprise gifts to their friends from a curated list of vendor offerings. Recipients of surprises must go on a hunt to locate their gift and won't know what the gift is until they arrive. Hunts are aided by GPS location and maps.
+Surprise Me is a full stack, feature-rich social app built with Python, React and Postgres. Surprise Me gives users the capability give surprise gifts to their friends from a curated list of vendor offerings. Recipients of surprises must go on a hunt to locate their gift and won't know what the gift is until they arrive. Hunts are aided by GPS location and maps.
 
 ## Inspiration
 
