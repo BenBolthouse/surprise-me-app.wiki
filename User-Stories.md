@@ -6,3 +6,8 @@
 | 2.b. | A sender user | Have a way to see more details about a vendor offering | Learn more about a product or service that I may eventually send to a friend of mine. |
 | 2.c. | A sender user | Have a way to immediately purchase a gift for a friend | Save time and avoid the hassle of the shopping cart. |
 | 2.d. | A sender user | Have a way to move gift ideas to a shopping cart | Put off purchasing a gift until a later time, or purchase more than one gift for more than one person at a time. |
+| 2.e. | A sender user | Have a way to manage forms of payment | Control which account to debit or credit for the purchase of gifts. |
+| 3.a. | A sender user | Have a checkout shopping cart for gifts | Purchase more than one gift for more than one person. |
+| 3.b. | A sender user | View a date-sorted list of gift purchases | Bring up details about a past purchase if ever the need arises. |
+| 4.a. | A user | Message my friends and have them receive the messages in real time | Keep in touch and hear about their experiences sending and receiving surprises. |
+| 4.b. | A recipient user | Be notified about a gift sent to me inside of my message history | Keep all of my important messages in one place. |
