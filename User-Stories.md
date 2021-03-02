@@ -11,4 +11,6 @@
 | 3.a. | A sender user | Have a checkout shopping cart for gifts | Purchase more than one gift for more than one person. |
 | 3.b. | A sender user | View a date-sorted list of gift purchases | Bring up details about a past purchase if ever the need arises. |
 | 4.a. | A user | Message my friends and have them receive the messages in real time | Keep in touch and hear about their experiences sending and receiving surprises. |
-| 4.b. | A recipient user | Be notified about a gift sent to me inside of my message history | Keep all of my important messages in one place. |
+| 4.b. | A recipient user | Be notified about a gift sent to me inside of my message history | Keep all of my important messages and notifications in one place. |
+| 5.a. | A recipient user | To initiate a "hunt" for a gift given to me from a friend | Get the gift without it needing to be delivered...and also, it's fun! |
+| 5.b. | A recipient user | Not know what the gift is until I arrive at the vendor location | Delay the element of surprise until I am ready to receive the gift. |
