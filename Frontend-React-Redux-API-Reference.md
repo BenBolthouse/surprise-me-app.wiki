@@ -16,8 +16,8 @@
 ## components
 
 * [components](#module_components)
-    * [.EmailInput(name, element, state, setState, validationAttributes, validationConstraints)](#module_components.EmailInput)
-    * [.PasswordInput(name, element, state, setState, validationAttributes, validationConstraints)](#module_components.PasswordInput)
+    * [.EmailInput(name, element, state, setState, validationAttributes, validationConstraints, showErrorsIcon, hideErrorsIcon)](#module_components.EmailInput)
+    * [.PasswordInput(name, element, state, setState, validationAttributes, validationConstraints, showErrorsIcon, hideErrorsIcon)](#module_components.PasswordInput)
     * [.View(name)](#module_components.View)
     * [.ViewRouteMatchHandler(name, path, exact)](#module_components.ViewRouteMatchHandler)
 
@@ -26,7 +26,7 @@
 
 <a name="module_components.EmailInput"></a>
 
-### components.EmailInput(name, element, state, setState, validationAttributes, validationConstraints)
+### components.EmailInput(name, element, state, setState, validationAttributes, validationConstraints, showErrorsIcon, hideErrorsIcon)
 Component renders an email input with control over **validation
 constraints**, **validation timing** based on event triggers, **input
 event handlers and attributes**, and **conditional rendering of input
@@ -34,7 +34,7 @@ errors** based on user interaction. Component also **binds to an argued
 state variable and update function** of a parent component whom is
 utilizing `React.useState`.
 
-**Kind**: static method of [<code>components</code>](#module_components)  
+**Kind**: static method of [<code>components</code>](#module_components)
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -44,13 +44,15 @@ utilizing `React.useState`.
 | setState | <code>function</code> | State update function from React's `useState` hook |
 | validationAttributes | <code>object</code> | First argument of validation.js validate function |
 | validationConstraints | <code>object</code> | Second argument of validation.js validate function |
+| showErrorsIcon | <code>React.Component</code> | Icon displayed when errors are present |
+| hideErrorsIcon | <code>React.Component</code> | Icon displayed when errors are visible |
 
 
 * * *
 
 <a name="module_components.PasswordInput"></a>
 
-### components.PasswordInput(name, element, state, setState, validationAttributes, validationConstraints)
+### components.PasswordInput(name, element, state, setState, validationAttributes, validationConstraints, showErrorsIcon, hideErrorsIcon)
 Component renders a password input with control over **validation
 constraints**, **validation timing** based on event triggers, **input
 event handlers and attributes**, and **conditional rendering of input
@@ -58,7 +60,7 @@ errors** based on user interaction. Component also **binds to an argued
 state variable and update function** of a parent component whom is
 utilizing `React.useState`.
 
-**Kind**: static method of [<code>components</code>](#module_components)  
+**Kind**: static method of [<code>components</code>](#module_components)
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -68,6 +70,8 @@ utilizing `React.useState`.
 | setState | <code>function</code> | State update function from React's `useState` hook |
 | validationAttributes | <code>object</code> | First argument of validation.js validate function |
 | validationConstraints | <code>object</code> | Second argument of validation.js validate function |
+| showErrorsIcon | <code>React.Component</code> | Icon displayed when errors are present |
+| hideErrorsIcon | <code>React.Component</code> | Icon displayed when errors are visible |
 
 
 * * *
@@ -77,7 +81,7 @@ utilizing `React.useState`.
 ### components.View(name)
 Component renders an application view.
 
-**Kind**: static method of [<code>components</code>](#module_components)  
+**Kind**: static method of [<code>components</code>](#module_components)
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -93,7 +97,7 @@ Renders `components.View` with an additional HTML attribute
 `br-view-match` whose value equals "match" or "no-match" based on URL
 path matching.
 
-**Kind**: static method of [<code>components</code>](#module_components)  
+**Kind**: static method of [<code>components</code>](#module_components)
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -120,7 +124,7 @@ path matching.
 ### store.actions
 Redux actions library
 
-**Kind**: static constant of [<code>store</code>](#module_store)  
+**Kind**: static constant of [<code>store</code>](#module_store)
 
 * * *
 
@@ -129,7 +133,7 @@ Redux actions library
 ### store.socketIoClient
 SocketIO configuration and events routes.
 
-**Kind**: static constant of [<code>store</code>](#module_store)  
+**Kind**: static constant of [<code>store</code>](#module_store)
 
 * * *
 
@@ -153,7 +157,7 @@ SocketIO configuration and events routes.
 ### utilities.validationConstraints
 Input constraints library utility for implementations of validate.js.
 
-**Kind**: static constant of [<code>utilities</code>](#module_utilities)  
+**Kind**: static constant of [<code>utilities</code>](#module_utilities)
 
 * * *
 
@@ -162,8 +166,8 @@ Input constraints library utility for implementations of validate.js.
 ### utilities.post() ⇒ <code>object</code>
 Convenience function invokes `utilities.fetch({..., method: "POST"})`.
 
-**Kind**: static method of [<code>utilities</code>](#module_utilities)  
-**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+**Kind**: static method of [<code>utilities</code>](#module_utilities)
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`
 
 * * *
 
@@ -172,8 +176,8 @@ Convenience function invokes `utilities.fetch({..., method: "POST"})`.
 ### utilities.get() ⇒ <code>object</code>
 Convenience function invokes `utilities.fetch({..., method: "GET"})`.
 
-**Kind**: static method of [<code>utilities</code>](#module_utilities)  
-**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+**Kind**: static method of [<code>utilities</code>](#module_utilities)
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`
 
 * * *
 
@@ -182,8 +186,8 @@ Convenience function invokes `utilities.fetch({..., method: "GET"})`.
 ### utilities.patch() ⇒ <code>object</code>
 Convenience function invokes `utilities.fetch({..., method: "PATCH"})`.
 
-**Kind**: static method of [<code>utilities</code>](#module_utilities)  
-**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+**Kind**: static method of [<code>utilities</code>](#module_utilities)
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`
 
 * * *
 
@@ -192,8 +196,8 @@ Convenience function invokes `utilities.fetch({..., method: "PATCH"})`.
 ### utilities.destroy() ⇒ <code>object</code>
 Convenience function invokes `utilities.fetch({..., method: "DELETE"})`.
 
-**Kind**: static method of [<code>utilities</code>](#module_utilities)  
-**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+**Kind**: static method of [<code>utilities</code>](#module_utilities)
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`
 
 * * *
 
@@ -202,8 +206,8 @@ Convenience function invokes `utilities.fetch({..., method: "DELETE"})`.
 ### utilities.fetch() ⇒ <code>object</code>
 Ajax request utility using the browser's built in fetch API.
 
-**Kind**: static method of [<code>utilities</code>](#module_utilities)  
-**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+**Kind**: static method of [<code>utilities</code>](#module_utilities)
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`
 
 * * *
 
@@ -224,7 +228,7 @@ Ajax request utility using the browser's built in fetch API.
 ### views.SignInView()
 Component renders a sign in view.
 
-**Kind**: static method of [<code>views</code>](#module_views)  
+**Kind**: static method of [<code>views</code>](#module_views)
 
 * * *
 
@@ -233,7 +237,7 @@ Component renders a sign in view.
 ### views.SignUpView()
 Component renders a registration view.
 
-**Kind**: static method of [<code>views</code>](#module_views)  
+**Kind**: static method of [<code>views</code>](#module_views)
 
 * * *
 
@@ -242,7 +246,7 @@ Component renders a registration view.
 ### views.StartView()
 Component renders the start view.
 
-**Kind**: static method of [<code>views</code>](#module_views)  
+**Kind**: static method of [<code>views</code>](#module_views)
 
 * * *
 
