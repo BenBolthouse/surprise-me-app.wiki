@@ -15,20 +15,11 @@
 
 ## components
 
-- [Modules](#modules)
-- [components](#components)
-  - [components.EmailInput(name, element, state, setState, validationAttributes, validationConstraints)](#componentsemailinputname-element-state-setstate-validationattributes-validationconstraints)
-  - [components.PasswordInput(name, element, state, setState, validationAttributes, validationConstraints)](#componentspasswordinputname-element-state-setstate-validationattributes-validationconstraints)
-  - [components.View(name)](#componentsviewname)
-  - [components.ViewRouteMatchHandler(name, path, exact)](#componentsviewroutematchhandlername-path-exact)
-- [store](#store)
-  - [store.actions](#storeactions)
-  - [store.configureStore](#storeconfigurestore)
-  - [store.socketIoClient](#storesocketioclient)
-- [utilities](#utilities)
-  - [utilities.fetch](#utilitiesfetch)
-  - [utilities.validationConstraints](#utilitiesvalidationconstraints)
-- [views](#views)
+* [components](#module_components)
+    * [.EmailInput(name, element, state, setState, validationAttributes, validationConstraints)](#module_components.EmailInput)
+    * [.PasswordInput(name, element, state, setState, validationAttributes, validationConstraints)](#module_components.PasswordInput)
+    * [.View(name)](#module_components.View)
+    * [.ViewRouteMatchHandler(name, path, exact)](#module_components.ViewRouteMatchHandler)
 
 
 * * *
@@ -119,7 +110,6 @@ path matching.
 
 * [store](#module_store)
     * [.actions](#module_store.actions)
-    * [.configureStore](#module_store.configureStore)
     * [.socketIoClient](#module_store.socketIoClient)
 
 
@@ -129,15 +119,6 @@ path matching.
 
 ### store.actions
 Redux actions library
-
-**Kind**: static constant of [<code>store</code>](#module_store)  
-
-* * *
-
-<a name="module_store.configureStore"></a>
-
-### store.configureStore
-For app initialization; configure store with enhancers and core reducer.
 
 **Kind**: static constant of [<code>store</code>](#module_store)  
 
@@ -157,18 +138,13 @@ SocketIO configuration and events routes.
 ## utilities
 
 * [utilities](#module_utilities)
-    * [.fetch](#module_utilities.fetch)
     * [.validationConstraints](#module_utilities.validationConstraints)
+    * [.post()](#module_utilities.post) ⇒ <code>object</code>
+    * [.get()](#module_utilities.get) ⇒ <code>object</code>
+    * [.patch()](#module_utilities.patch) ⇒ <code>object</code>
+    * [.destroy()](#module_utilities.destroy) ⇒ <code>object</code>
+    * [.fetch()](#module_utilities.fetch) ⇒ <code>object</code>
 
-
-* * *
-
-<a name="module_utilities.fetch"></a>
-
-### utilities.fetch
-Ajax request utility using the browser's built in fetch API.
-
-**Kind**: static constant of [<code>utilities</code>](#module_utilities)  
 
 * * *
 
@@ -181,9 +157,92 @@ Input constraints library utility for implementations of validate.js.
 
 * * *
 
+<a name="module_utilities.post"></a>
+
+### utilities.post() ⇒ <code>object</code>
+Convenience function invokes `utilities.fetch({..., method: "POST"})`.
+
+**Kind**: static method of [<code>utilities</code>](#module_utilities)  
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+
+* * *
+
+<a name="module_utilities.get"></a>
+
+### utilities.get() ⇒ <code>object</code>
+Convenience function invokes `utilities.fetch({..., method: "GET"})`.
+
+**Kind**: static method of [<code>utilities</code>](#module_utilities)  
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+
+* * *
+
+<a name="module_utilities.patch"></a>
+
+### utilities.patch() ⇒ <code>object</code>
+Convenience function invokes `utilities.fetch({..., method: "PATCH"})`.
+
+**Kind**: static method of [<code>utilities</code>](#module_utilities)  
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+
+* * *
+
+<a name="module_utilities.destroy"></a>
+
+### utilities.destroy() ⇒ <code>object</code>
+Convenience function invokes `utilities.fetch({..., method: "DELETE"})`.
+
+**Kind**: static method of [<code>utilities</code>](#module_utilities)  
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+
+* * *
+
+<a name="module_utilities.fetch"></a>
+
+### utilities.fetch() ⇒ <code>object</code>
+Ajax request utility using the browser's built in fetch API.
+
+**Kind**: static method of [<code>utilities</code>](#module_utilities)  
+**Returns**: <code>object</code> - Data and http status code as object `{ data, status }`  
+
+* * *
+
 <a name="module_views"></a>
 
 ## views
+
+* [views](#module_views)
+    * [.SignInView()](#module_views.SignInView)
+    * [.SignUpView()](#module_views.SignUpView)
+    * [.StartView()](#module_views.StartView)
+
+
+* * *
+
+<a name="module_views.SignInView"></a>
+
+### views.SignInView()
+Component renders a sign in view.
+
+**Kind**: static method of [<code>views</code>](#module_views)  
+
+* * *
+
+<a name="module_views.SignUpView"></a>
+
+### views.SignUpView()
+Component renders a registration view.
+
+**Kind**: static method of [<code>views</code>](#module_views)  
+
+* * *
+
+<a name="module_views.StartView"></a>
+
+### views.StartView()
+Component renders the start view.
+
+**Kind**: static method of [<code>views</code>](#module_views)  
 
 * * *
 
